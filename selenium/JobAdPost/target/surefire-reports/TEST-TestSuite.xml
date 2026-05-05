@@ -1,0 +1,821 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="1419.432" tests="20" errors="0" skipped="0" failures="8">
+  <properties>
+    <property name="java.specification.version" value="22"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="E:\Code\Github\idk2\CVConnect\BE\tests\selenium2\JobAdPost\target\test-classes;E:\Code\Github\idk2\CVConnect\BE\tests\selenium2\JobAdPost\target\classes;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-java\4.20.0\selenium-java-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-api\4.20.0\selenium-api-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.20.0\selenium-chrome-driver-4.20.0.jar;C:\Users\PC\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.20.0\selenium-chromium-driver-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-json\4.20.0\selenium-json-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.20.0\selenium-manager-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v122\4.20.0\selenium-devtools-v122-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v123\4.20.0\selenium-devtools-v123-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v124\4.20.0\selenium-devtools-v124-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.20.0\selenium-devtools-v85-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.20.0\selenium-edge-driver-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.20.0\selenium-firefox-driver-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-http\4.20.0\selenium-http-4.20.0.jar;C:\Users\PC\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.20.0\selenium-ie-driver-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.20.0\selenium-remote-driver-4.20.0.jar;C:\Users\PC\.m2\repository\com\google\guava\guava\33.1.0-jre\guava-33.1.0-jre.jar;C:\Users\PC\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\PC\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\PC\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\PC\.m2\repository\org\checkerframework\checker-qual\3.42.0\checker-qual-3.42.0.jar;C:\Users\PC\.m2\repository\com\google\errorprone\error_prone_annotations\2.26.1\error_prone_annotations-2.26.1.jar;C:\Users\PC\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\PC\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-api\1.37.0\opentelemetry-api-1.37.0.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-context\1.37.0\opentelemetry-context-1.37.0.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.37.0\opentelemetry-exporter-logging-1.37.0.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.37.0\opentelemetry-sdk-common-1.37.0.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.37.0\opentelemetry-sdk-extension-autoconfigure-spi-1.37.0.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.37.0\opentelemetry-sdk-extension-autoconfigure-1.37.0.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.37.0-alpha\opentelemetry-api-incubator-1.37.0-alpha.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.37.0\opentelemetry-sdk-trace-1.37.0.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.37.0\opentelemetry-sdk-1.37.0.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.37.0\opentelemetry-sdk-metrics-1.37.0.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.37.0\opentelemetry-sdk-logs-1.37.0.jar;C:\Users\PC\.m2\repository\net\bytebuddy\byte-buddy\1.14.14\byte-buddy-1.14.14.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-os\4.20.0\selenium-os-4.20.0.jar;C:\Users\PC\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.20.0\selenium-safari-driver-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-support\4.20.0\selenium-support-4.20.0.jar;C:\Users\PC\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\PC\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\PC\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\PC\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\PC\.m2\repository\org\apache\poi\poi-ooxml\5.2.5\poi-ooxml-5.2.5.jar;C:\Users\PC\.m2\repository\org\apache\poi\poi\5.2.5\poi-5.2.5.jar;C:\Users\PC\.m2\repository\commons-codec\commons-codec\1.16.0\commons-codec-1.16.0.jar;C:\Users\PC\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\PC\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\PC\.m2\repository\org\apache\poi\poi-ooxml-lite\5.2.5\poi-ooxml-lite-5.2.5.jar;C:\Users\PC\.m2\repository\org\apache\xmlbeans\xmlbeans\5.2.0\xmlbeans-5.2.0.jar;C:\Users\PC\.m2\repository\org\apache\commons\commons-compress\1.25.0\commons-compress-1.25.0.jar;C:\Users\PC\.m2\repository\commons-io\commons-io\2.15.0\commons-io-2.15.0.jar;C:\Users\PC\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\PC\.m2\repository\org\apache\logging\log4j\log4j-api\2.21.1\log4j-api-2.21.1.jar;C:\Users\PC\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\PC\.m2\repository\org\slf4j\slf4j-simple\2.0.13\slf4j-simple-2.0.13.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Bangkok"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="22"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="F:\Download\jdk22\bin"/>
+    <property name="sun.java.command" value="C:\Users\PC\AppData\Local\Temp\surefire8882990647538787276\surefirebooter-20260506051458250_3.jar C:\Users\PC\AppData\Local\Temp\surefire8882990647538787276 2026-05-06T05-14-58_162-jvmRun1 surefire-20260506051458250_1tmp surefire_0-20260506051458250_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="E:\Code\Github\idk2\CVConnect\BE\tests\selenium2\JobAdPost\target\test-classes;E:\Code\Github\idk2\CVConnect\BE\tests\selenium2\JobAdPost\target\classes;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-java\4.20.0\selenium-java-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-api\4.20.0\selenium-api-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.20.0\selenium-chrome-driver-4.20.0.jar;C:\Users\PC\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.20.0\selenium-chromium-driver-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-json\4.20.0\selenium-json-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.20.0\selenium-manager-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v122\4.20.0\selenium-devtools-v122-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v123\4.20.0\selenium-devtools-v123-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v124\4.20.0\selenium-devtools-v124-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.20.0\selenium-devtools-v85-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.20.0\selenium-edge-driver-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.20.0\selenium-firefox-driver-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-http\4.20.0\selenium-http-4.20.0.jar;C:\Users\PC\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.20.0\selenium-ie-driver-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.20.0\selenium-remote-driver-4.20.0.jar;C:\Users\PC\.m2\repository\com\google\guava\guava\33.1.0-jre\guava-33.1.0-jre.jar;C:\Users\PC\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\PC\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\PC\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\PC\.m2\repository\org\checkerframework\checker-qual\3.42.0\checker-qual-3.42.0.jar;C:\Users\PC\.m2\repository\com\google\errorprone\error_prone_annotations\2.26.1\error_prone_annotations-2.26.1.jar;C:\Users\PC\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\PC\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-api\1.37.0\opentelemetry-api-1.37.0.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-context\1.37.0\opentelemetry-context-1.37.0.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.37.0\opentelemetry-exporter-logging-1.37.0.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.37.0\opentelemetry-sdk-common-1.37.0.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.37.0\opentelemetry-sdk-extension-autoconfigure-spi-1.37.0.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.37.0\opentelemetry-sdk-extension-autoconfigure-1.37.0.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.37.0-alpha\opentelemetry-api-incubator-1.37.0-alpha.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.37.0\opentelemetry-sdk-trace-1.37.0.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.37.0\opentelemetry-sdk-1.37.0.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.37.0\opentelemetry-sdk-metrics-1.37.0.jar;C:\Users\PC\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.37.0\opentelemetry-sdk-logs-1.37.0.jar;C:\Users\PC\.m2\repository\net\bytebuddy\byte-buddy\1.14.14\byte-buddy-1.14.14.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-os\4.20.0\selenium-os-4.20.0.jar;C:\Users\PC\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.20.0\selenium-safari-driver-4.20.0.jar;C:\Users\PC\.m2\repository\org\seleniumhq\selenium\selenium-support\4.20.0\selenium-support-4.20.0.jar;C:\Users\PC\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\PC\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\PC\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\PC\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\PC\.m2\repository\org\apache\poi\poi-ooxml\5.2.5\poi-ooxml-5.2.5.jar;C:\Users\PC\.m2\repository\org\apache\poi\poi\5.2.5\poi-5.2.5.jar;C:\Users\PC\.m2\repository\commons-codec\commons-codec\1.16.0\commons-codec-1.16.0.jar;C:\Users\PC\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\PC\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\PC\.m2\repository\org\apache\poi\poi-ooxml-lite\5.2.5\poi-ooxml-lite-5.2.5.jar;C:\Users\PC\.m2\repository\org\apache\xmlbeans\xmlbeans\5.2.0\xmlbeans-5.2.0.jar;C:\Users\PC\.m2\repository\org\apache\commons\commons-compress\1.25.0\commons-compress-1.25.0.jar;C:\Users\PC\.m2\repository\commons-io\commons-io\2.15.0\commons-io-2.15.0.jar;C:\Users\PC\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\PC\.m2\repository\org\apache\logging\log4j\log4j-api\2.21.1\log4j-api-2.21.1.jar;C:\Users\PC\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\PC\.m2\repository\org\slf4j\slf4j-simple\2.0.13\slf4j-simple-2.0.13.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\PC"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-07-16"/>
+    <property name="java.home" value="F:\Download\jdk22"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="E:\Code\Github\idk2\CVConnect\BE\tests\selenium2\JobAdPost"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\PC\AppData\Local\Temp\surefire8882990647538787276\surefirebooter-20260506051458250_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="22.0.2+9-70"/>
+    <property name="webdriver.edge.driver" value="E:\Code\Github\idk2\edgedriver_win64\msedgedriver.exe"/>
+    <property name="user.name" value="PC"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\PC\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\PC\AppData\Local\Temp\"/>
+    <property name="java.version" value="22.0.2"/>
+    <property name="user.dir" value="E:\Code\Github\idk2\CVConnect\BE\tests\selenium2\JobAdPost"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="F:\Download\jdk22\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;F:\Download\Git\cmd;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Program Files\nodejs\;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Users\PC\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\PC\AppData\Local\Programs\Python\Python311\;f:\Trae\bin;C:\Users\PC\AppData\Local\Microsoft\WindowsApps;F:\Download\IntelliJ IDEA 2026.1\bin;C:\Users\PC\AppData\Local\GitHubDesktop\bin;F:\Download\jdk22\bin;E:\Download\apache-maven-3.9.14-bin\apache-maven-3.9.14\bin;C:\Users\PC\AppData\Local\Python\bin;C:\Users\PC\AppData\Roaming\npm;D:\cursor\resources\app\bin;D:\Antigravity\bin;c:\Users\PC\.antigravity\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\scripts\noConfigScripts;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="22.0.2+9-70"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="66.0"/>
+  </properties>
+  <testcase name="testJobAdPosting[TestCase{id=&apos;TC-JAP-01&apos;, objective=&apos;Verify job ad is created, posted public successfully and displayed correctly&apos;, technique=&apos;Equivalence Class Paritioning (ECP)&apos;}](1)" classname="com.cvconnect.selenium.jobad.JobAdTest" time="64.212">
+    <system-out><![CDATA[...
+... TestNG 7.10.2 by Cédric Beust (cedric@beust.com)
+...
+
+[JobAdTest] Doc duoc 83 test case tu Excel.
+[JobAdTest] Dang nhap voi tai khoan: orgadmin1
+[JobAdTest] Dang nhap thanh cong. URL: http://localhost:3000/org/candidate
+
+========================================
+// TC-JAP-01: Verify job ad is created, posted public successfully and displayed correctly
+// Muc tieu: Verify job ad is created, posted public successfully and displayed correctly
+// Ky thuat: Equivalence Class Paritioning (ECP)
+// Du lieu dau vao:
+Organize (general)
+title: Intern Game Developer
+department: Kỹ thuật
+position: Game Developer
+level: Thực tập sinh
+location: 96A Trần Phú, Phường Hà Đông, Thành phố Hà Nội
+type of work: Bán thời gian
+ad deadline: 05/06/2026
+num of recruits: 3
+Salary
+method: Theo khoảng
+from: 2000000
+to: 5000000
+currency: Việt Nam Đồng
+job description: "Tìm kiếm TTS cho vị trí Game Dev
+Yêu cầu biết ít nhất 1 trong các ngôn ngữ: C++, C#, Java"
+HR info 
+name: Trung Industry
+phone: 0987654321 (auto filled)
+email: dorakido72@gmail.com (auto filled)
+// Ket qua mong doi: Display created job ad successful dialog, job ad is saved
+[TC-JAP-01] Keys trong data map: [level, description, salaryMethod, title, hrPic, salaryFrom, location, currency, position, department, jobType, deadline, salaryTo, numberOfRecruits]
+[Datepicker] Hien tai: May (5) 2026 | Muc tieu: thang 6 nam 2026
+[Datepicker] Hien tai: Jun (6) 2026 | Muc tieu: thang 6 nam 2026
+[JobAdPage] Da click trigger 'Luu va dang tin'
+[JobAdPage] Da chon visibility: Công khai
+// Ket qua thuc te: Tao tin thanh cong: Created successfully
+// Ket qua: PASS
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+ERROR StatusLogger Log4j2 could not find a logging implementation. Please add log4j-core to the classpath. Using SimpleLogger to log to the console...
+May 06, 2026 5:15:00 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+May 06, 2026 5:15:00 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.3912.98. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.20.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testJobAdPosting[TestCase{id=&apos;TC-JAP-02&apos;, objective=&apos;Verify job ad is created, posted internal successfully and displayed correctly&apos;, technique=&apos;Equivalence Class Paritioning (ECP)&apos;}](2)" classname="com.cvconnect.selenium.jobad.JobAdTest" time="64.014">
+    <system-out><![CDATA[
+========================================
+// TC-JAP-02: Verify job ad is created, posted internal successfully and displayed correctly
+// Muc tieu: Verify job ad is created, posted internal successfully and displayed correctly
+// Ky thuat: Equivalence Class Paritioning (ECP)
+// Du lieu dau vao:
+Organize (general)
+title: Intern Game Developer
+department: Kỹ thuật
+position: Game Developer
+level: Thực tập sinh
+location: 96A Trần Phú, Phường Hà Đông, Thành phố Hà Nội
+type of work: Bán thời gian
+ad deadline: 05/06/2026
+num of recruits: 3
+Salary
+method: Theo khoảng
+from: 2000000
+to: 5000000
+currency: Việt Nam Đồng
+job description: "Tìm kiếm TTS cho vị trí Game Dev
+Yêu cầu biết ít nhất 1 trong các ngôn ngữ: C++, C#, Java"
+HR info 
+name: Trung Industry
+phone: 0987654321 (auto filled)
+email: dorakido72@gmail.com (auto filled)
+// Ket qua mong doi: Display created job ad successful dialog, job ad is saved
+[TC-JAP-02] Keys trong data map: [level, description, salaryMethod, title, hrPic, salaryFrom, location, currency, position, department, jobType, deadline, salaryTo, numberOfRecruits]
+[Datepicker] Hien tai: May (5) 2026 | Muc tieu: thang 6 nam 2026
+[Datepicker] Hien tai: Jun (6) 2026 | Muc tieu: thang 6 nam 2026
+[JobAdPage] Da click trigger 'Luu va dang tin'
+[JobAdPage] Da chon visibility: Nội bộ
+// Ket qua thuc te: Tao tin thanh cong: Created successfully
+// Ket qua: PASS
+]]></system-out>
+  </testcase>
+  <testcase name="testJobAdPosting[TestCase{id=&apos;TC-JAP-03&apos;, objective=&apos;Validate invalid values - title field with some special character&apos;, technique=&apos;ECP&apos;}](3)" classname="com.cvconnect.selenium.jobad.JobAdTest" time="63.501">
+    <system-out><![CDATA[
+========================================
+// TC-JAP-03: Validate invalid values - title field with some special character
+// Muc tieu: Validate invalid values - title field with some special character
+// Ky thuat: ECP
+// Du lieu dau vao:
+Organize (general)
+title: aaa<>>><<?? -@@ {}||@@><>>>.,';]11
+
+Other required fields are filled with valid values of that field
+// Ket qua mong doi: Display an error message to tell user not to use special character, job ad is not saved 
+- special character can use include: ()+-,./
+[TC-JAP-03] Keys trong data map: [level, description, salaryMethod, title, hrPic, salaryFrom, location, currency, position, department, jobType, deadline, salaryTo, numberOfRecruits]
+[Datepicker] Hien tai: May (5) 2026 | Muc tieu: thang 6 nam 2026
+[Datepicker] Hien tai: Jun (6) 2026 | Muc tieu: thang 6 nam 2026
+[JobAdPage] Da click trigger 'Luu va dang tin'
+[JobAdPage] Da chon visibility: Công khai
+// Ket qua thuc te: Tao tin thanh cong: Created successfully
+// Ket qua: PASS
+]]></system-out>
+  </testcase>
+  <testcase name="testJobAdPosting[TestCase{id=&apos;TC-JAP-04&apos;, objective=&apos;Validate trim space character&apos;, technique=&apos;ECP&apos;}](4)" classname="com.cvconnect.selenium.jobad.JobAdTest" time="63.47">
+    <system-out><![CDATA[
+========================================
+// TC-JAP-04: Validate trim space character
+// Muc tieu: Validate trim space character
+// Ky thuat: ECP
+// Du lieu dau vao:
+Organize (general)
+title:    AB C      
+
+Other required fields are filled with valid values of that field
+// Ket qua mong doi: Display created job ad successful dialog, job ad is saved
+[TC-JAP-04] Keys trong data map: [level, description, salaryMethod, title, hrPic, salaryFrom, location, currency, position, department, jobType, deadline, salaryTo, numberOfRecruits]
+[Datepicker] Hien tai: May (5) 2026 | Muc tieu: thang 6 nam 2026
+[Datepicker] Hien tai: Jun (6) 2026 | Muc tieu: thang 6 nam 2026
+[JobAdPage] Da click trigger 'Luu va dang tin'
+[JobAdPage] Da chon visibility: Công khai
+// Ket qua thuc te: Tao tin thanh cong: Created successfully
+// Ket qua: PASS
+]]></system-out>
+  </testcase>
+  <testcase name="testJobAdPosting[TestCase{id=&apos;TC-JAP-05&apos;, objective=&apos;Validate invalid input - title field with only space character&apos;, technique=&apos;ECP&apos;}](5)" classname="com.cvconnect.selenium.jobad.JobAdTest" time="98.63">
+    <system-out><![CDATA[
+========================================
+// TC-JAP-05: Validate invalid input - title field with only space character
+// Muc tieu: Validate invalid input - title field with only space character
+// Ky thuat: ECP
+// Du lieu dau vao:
+Organize (general)
+title:            
+
+Other required fields are filled with valid values of that field
+// Ket qua mong doi: Display an error message telling user to fill the title, disable post button
+[TC-JAP-05] Keys trong data map: [level, description, salaryMethod, title, hrPic, salaryFrom, location, currency, position, department, jobType, deadline, salaryTo, numberOfRecruits]
+[Datepicker] Hien tai: May (5) 2026 | Muc tieu: thang 6 nam 2026
+[Datepicker] Hien tai: Jun (6) 2026 | Muc tieu: thang 6 nam 2026
+[JobAdPage] Da click trigger 'Luu va dang tin'
+// Ket qua thuc te: Loi validation: Mời nhập tiêu đề
+// Ket qua: PASS
+]]></system-out>
+    <system-err><![CDATA[[JobAdPage] submitWithVisibility loi: Expected condition failed: waiting for visibility of element located by By.cssSelector: [role='menuitem'] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.2'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 147.0.3912.98, fedcm:accounts: true, goog:processID: 31136, ms:edgeOptions: {debuggerAddress: localhost:63756}, msedge: {msedgedriverVersion: 147.0.3912.98 (6cae4df1a4ff..., userDataDir: C:\Users\PC\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63756/devtoo..., se:cdpVersion: 147.0.3912.98, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1d4fa156661bf9ab0780c71a42573f73
+]]></system-err>
+  </testcase>
+  <testcase name="testJobAdPosting[TestCase{id=&apos;TC-JAP-06&apos;, objective=&apos;Validate that title input is limited to 255 characters&apos;, technique=&apos;BVA&apos;}](6)" classname="com.cvconnect.selenium.jobad.JobAdTest" time="64.01">
+    <system-out><![CDATA[
+========================================
+// TC-JAP-06: Validate that title input is limited to 255 characters
+// Muc tieu: Validate that title input is limited to 255 characters
+// Ky thuat: BVA
+// Du lieu dau vao:
+Organize (general)
+title: GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG (255 characters)
+
+Other required fields are filled with valid values of that field
+// Ket qua mong doi: Input is restricted to 255 characters, can't type more
+[TC-JAP-06] Keys trong data map: [level, description, salaryMethod, title, hrPic, salaryFrom, location, currency, position, department, jobType, deadline, salaryTo, numberOfRecruits]
+[Datepicker] Hien tai: May (5) 2026 | Muc tieu: thang 6 nam 2026
+[Datepicker] Hien tai: Jun (6) 2026 | Muc tieu: thang 6 nam 2026
+[JobAdPage] Da click trigger 'Luu va dang tin'
+[JobAdPage] Da chon visibility: Công khai
+// Ket qua thuc te: Tao tin thanh cong: Created successfully
+// Ket qua: PASS
+]]></system-out>
+  </testcase>
+  <testcase name="testJobAdPosting[TestCase{id=&apos;TC-JAP-07&apos;, objective=&apos;Validate that title input is limited to 255 characters&apos;, technique=&apos;Boundary value analysis (BVA)&apos;}](7)" classname="com.cvconnect.selenium.jobad.JobAdTest" time="63.487">
+    <system-out><![CDATA[
+========================================
+// TC-JAP-07: Validate that title input is limited to 255 characters
+// Muc tieu: Validate that title input is limited to 255 characters
+// Ky thuat: Boundary value analysis (BVA)
+// Du lieu dau vao:
+Organize (general)
+title: asdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasdasd (258 characters)
+// Ket qua mong doi: Input is restricted to 255 characters
+[TC-JAP-07] Keys trong data map: [level, description, salaryMethod, title, hrPic, salaryFrom, location, currency, position, department, jobType, deadline, salaryTo, numberOfRecruits]
+[Datepicker] Hien tai: May (5) 2026 | Muc tieu: thang 6 nam 2026
+[Datepicker] Hien tai: Jun (6) 2026 | Muc tieu: thang 6 nam 2026
+[JobAdPage] Da click trigger 'Luu va dang tin'
+[JobAdPage] Da chon visibility: Công khai
+// Ket qua thuc te: Tao tin thanh cong: Created successfully
+// Ket qua: PASS
+]]></system-out>
+  </testcase>
+  <testcase name="testJobAdPosting[TestCase{id=&apos;TC-JAP-08&apos;, objective=&apos;Validate invalid values -  num of recruits field with negative value&apos;, technique=&apos;BVA&apos;}](8)" classname="com.cvconnect.selenium.jobad.JobAdTest" time="57.587">
+    <system-out><![CDATA[
+========================================
+// TC-JAP-08: Validate invalid values -  num of recruits field with negative value
+// Muc tieu: Validate invalid values -  num of recruits field with negative value
+// Ky thuat: BVA
+// Du lieu dau vao:
+Organize (general)
+num of recruits: -1
+
+Other required fields are filled with valid values of that field
+// Ket qua mong doi: Display an error message to tell user to fill in with a positive number, job ad is not saved
+[TC-JAP-08] Keys trong data map: [level, description, salaryMethod, title, hrPic, salaryFrom, location, currency, position, department, jobType, deadline, salaryTo, numberOfRecruits]
+[Datepicker] Hien tai: May (5) 2026 | Muc tieu: thang 6 nam 2026
+[Datepicker] Hien tai: Jun (6) 2026 | Muc tieu: thang 6 nam 2026
+[JobAdPage] Da click trigger 'Luu va dang tin'
+[JobAdPage] Da chon visibility: Công khai
+// Ket qua thuc te: Tao tin thanh cong: Created successfully
+// Ket qua: PASS
+]]></system-out>
+  </testcase>
+  <testcase name="testJobAdPosting[TestCase{id=&apos;TC-JAP-09&apos;, objective=&apos;Validate invalid values -  num of recruits field with decimal number&apos;, technique=&apos;ECP&apos;}](9)" classname="com.cvconnect.selenium.jobad.JobAdTest" time="63.225">
+    <system-out><![CDATA[
+========================================
+// TC-JAP-09: Validate invalid values -  num of recruits field with decimal number
+// Muc tieu: Validate invalid values -  num of recruits field with decimal number
+// Ky thuat: ECP
+// Du lieu dau vao:
+Organize (general)
+num of recruits: 1.5
+
+Other required fields are filled with valid values of that field
+// Ket qua mong doi: Display an error message to tell user not to fill in with a decimal number, job ad is not saved
+[TC-JAP-09] Keys trong data map: [level, description, salaryMethod, title, hrPic, salaryFrom, location, currency, position, department, jobType, deadline, salaryTo, numberOfRecruits]
+[Datepicker] Hien tai: May (5) 2026 | Muc tieu: thang 6 nam 2026
+[Datepicker] Hien tai: Jun (6) 2026 | Muc tieu: thang 6 nam 2026
+[JobAdPage] Da click trigger 'Luu va dang tin'
+[JobAdPage] Da chon visibility: Công khai
+// Ket qua thuc te: Tao tin thanh cong - da chuyen ve danh sach
+// Ket qua: PASS
+]]></system-out>
+  </testcase>
+  <testcase name="testJobAdPosting[TestCase{id=&apos;TC-JAP-10&apos;, objective=&apos;Validate invalid values -  num of recruits field with number 0&apos;, technique=&apos;BVA&apos;}](10)" classname="com.cvconnect.selenium.jobad.JobAdTest" time="68.585">
+    <failure message="[TC-JAP-10] FAIL - Loi validation: Minimum recruitment number is 1" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: [TC-JAP-10] FAIL - Loi validation: Minimum recruitment number is 1
+	at org.testng.Assert.fail(Assert.java:111)
+	at com.cvconnect.selenium.jobad.JobAdTest.testJobAdPosting(JobAdTest.java:173)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+    <system-out><![CDATA[
+========================================
+// TC-JAP-10: Validate invalid values -  num of recruits field with number 0
+// Muc tieu: Validate invalid values -  num of recruits field with number 0
+// Ky thuat: BVA
+// Du lieu dau vao:
+Organize (general)
+num of recruits: 0
+
+Other required fields are filled with valid values of that field
+// Ket qua mong doi: Display an error message to tell user to fill in with a positive number with minimum is 1, job ad is not saved
+[TC-JAP-10] Keys trong data map: [level, description, salaryMethod, title, hrPic, salaryFrom, location, currency, position, department, jobType, deadline, salaryTo, numberOfRecruits]
+[Datepicker] Hien tai: May (5) 2026 | Muc tieu: thang 6 nam 2026
+[Datepicker] Hien tai: Jun (6) 2026 | Muc tieu: thang 6 nam 2026
+[JobAdPage] Da click trigger 'Luu va dang tin'
+[JobAdPage] Da chon visibility: Công khai
+// Ket qua thuc te: Loi validation: Minimum recruitment number is 1
+// Ket qua: FAIL
+]]></system-out>
+  </testcase>
+  <testcase name="testJobAdPosting[TestCase{id=&apos;TC-JAP-11&apos;, objective=&apos;Validate invalid values -  num of recruits field with special characters&apos;, technique=&apos;ECP&apos;}](11)" classname="com.cvconnect.selenium.jobad.JobAdTest" time="94.988">
+    <failure message="[TC-JAP-11] FAIL - Khong co phan hoi ro rang tu he thong" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: [TC-JAP-11] FAIL - Khong co phan hoi ro rang tu he thong
+	at org.testng.Assert.fail(Assert.java:111)
+	at com.cvconnect.selenium.jobad.JobAdTest.testJobAdPosting(JobAdTest.java:173)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+    <system-out><![CDATA[
+========================================
+// TC-JAP-11: Validate invalid values -  num of recruits field with special characters
+// Muc tieu: Validate invalid values -  num of recruits field with special characters
+// Ky thuat: ECP
+// Du lieu dau vao:
+Organize (general)
+num of recruits: -@><??:":{
+
+Other required fields are filled with valid values of that field
+// Ket qua mong doi: Display an error message to tell user to fill in with a positive number, job ad is not saved
+[TC-JAP-11] Keys trong data map: [level, description, salaryMethod, title, hrPic, salaryFrom, location, currency, position, department, jobType, deadline, salaryTo, numberOfRecruits]
+[Datepicker] Hien tai: May (5) 2026 | Muc tieu: thang 6 nam 2026
+[Datepicker] Hien tai: Jun (6) 2026 | Muc tieu: thang 6 nam 2026
+[JobAdPage] Da click trigger 'Luu va dang tin'
+// Ket qua thuc te: Khong co phan hoi ro rang tu he thong
+// Ket qua: FAIL
+]]></system-out>
+    <system-err><![CDATA[[JobAdPage] submitWithVisibility loi: Expected condition failed: waiting for visibility of element located by By.cssSelector: [role='menuitem'] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.2'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 147.0.3912.98, fedcm:accounts: true, goog:processID: 31136, ms:edgeOptions: {debuggerAddress: localhost:63756}, msedge: {msedgedriverVersion: 147.0.3912.98 (6cae4df1a4ff..., userDataDir: C:\Users\PC\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63756/devtoo..., se:cdpVersion: 147.0.3912.98, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1d4fa156661bf9ab0780c71a42573f73
+]]></system-err>
+  </testcase>
+  <testcase name="testJobAdPosting[TestCase{id=&apos;TC-JAP-12&apos;, objective=&apos;Validate invalid values -  num of recruits field with a very large number&apos;, technique=&apos;BVA&apos;}](12)" classname="com.cvconnect.selenium.jobad.JobAdTest" time="73.857">
+    <failure message="[TC-JAP-12] FAIL - Loi validation: Invalid data format" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: [TC-JAP-12] FAIL - Loi validation: Invalid data format
+	at org.testng.Assert.fail(Assert.java:111)
+	at com.cvconnect.selenium.jobad.JobAdTest.testJobAdPosting(JobAdTest.java:173)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+    <system-out><![CDATA[
+========================================
+// TC-JAP-12: Validate invalid values -  num of recruits field with a very large number
+// Muc tieu: Validate invalid values -  num of recruits field with a very large number
+// Ky thuat: BVA
+// Du lieu dau vao:
+Organize (general)
+num of recruits: 11111111111111112000000000000
+
+Other required fields are filled with valid values of that field
+// Ket qua mong doi: Display an error message to tell user to fill in with a valid number, job ad is not saved
+[TC-JAP-12] Keys trong data map: [level, description, salaryMethod, title, hrPic, salaryFrom, location, currency, position, department, jobType, deadline, salaryTo, numberOfRecruits]
+[Datepicker] Hien tai: May (5) 2026 | Muc tieu: thang 6 nam 2026
+[Datepicker] Hien tai: Jun (6) 2026 | Muc tieu: thang 6 nam 2026
+[JobAdPage] Da click trigger 'Luu va dang tin'
+[JobAdPage] Da chon visibility: Công khai
+// Ket qua thuc te: Loi validation: Invalid data format
+// Ket qua: FAIL
+]]></system-out>
+  </testcase>
+  <testcase name="testJobAdPosting[TestCase{id=&apos;TC-JAP-13&apos;, objective=&apos;Validate invalid values -  num of recruits field with space character between numbers&apos;, technique=&apos;ECP&apos;}](13)" classname="com.cvconnect.selenium.jobad.JobAdTest" time="56.568">
+    <failure message="[TC-JAP-13] FAIL - Tao tin thanh cong: Created successfully" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: [TC-JAP-13] FAIL - Tao tin thanh cong: Created successfully
+	at org.testng.Assert.fail(Assert.java:111)
+	at com.cvconnect.selenium.jobad.JobAdTest.testJobAdPosting(JobAdTest.java:173)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+    <system-out><![CDATA[
+========================================
+// TC-JAP-13: Validate invalid values -  num of recruits field with space character between numbers
+// Muc tieu: Validate invalid values -  num of recruits field with space character between numbers
+// Ky thuat: ECP
+// Du lieu dau vao:
+Organize (general)
+num of recruits: 1 2
+
+Other required fields are filled with valid values of that field
+// Ket qua mong doi: Display an error message to tell user to fill in with a valid number
+[TC-JAP-13] Keys trong data map: [level, description, salaryMethod, title, hrPic, salaryFrom, location, currency, position, department, jobType, deadline, salaryTo, numberOfRecruits]
+[Datepicker] Hien tai: May (5) 2026 | Muc tieu: thang 6 nam 2026
+[Datepicker] Hien tai: Jun (6) 2026 | Muc tieu: thang 6 nam 2026
+[JobAdPage] Da click trigger 'Luu va dang tin'
+[JobAdPage] Da chon visibility: Công khai
+// Ket qua thuc te: Tao tin thanh cong: Created successfully
+// Ket qua: FAIL
+]]></system-out>
+  </testcase>
+  <testcase name="testJobAdPosting[TestCase{id=&apos;TC-JAP-14&apos;, objective=&apos;Validate trim space character&apos;, technique=&apos;ECP&apos;}](14)" classname="com.cvconnect.selenium.jobad.JobAdTest" time="71.746">
+    <system-out><![CDATA[
+========================================
+// TC-JAP-14: Validate trim space character
+// Muc tieu: Validate trim space character
+// Ky thuat: ECP
+// Du lieu dau vao:
+Organize (general)
+num of recruits:   1  
+
+Other required fields are filled with valid values of that field
+// Ket qua mong doi: Display created job ad successful dialog, job ad is saved
+[TC-JAP-14] Keys trong data map: [level, description, salaryMethod, title, hrPic, salaryFrom, location, currency, position, department, jobType, deadline, salaryTo, numberOfRecruits]
+[Datepicker] Hien tai: May (5) 2026 | Muc tieu: thang 6 nam 2026
+[Datepicker] Hien tai: Jun (6) 2026 | Muc tieu: thang 6 nam 2026
+[JobAdPage] Da click trigger 'Luu va dang tin'
+[JobAdPage] Da chon visibility: Công khai
+// Ket qua thuc te: Tao tin thanh cong - da chuyen ve danh sach
+// Ket qua: PASS
+]]></system-out>
+  </testcase>
+  <testcase name="testJobAdPosting[TestCase{id=&apos;TC-JAP-15&apos;, objective=&apos;Validate invalid values -  salary from field with negative value&apos;, technique=&apos;BVA&apos;}](15)" classname="com.cvconnect.selenium.jobad.JobAdTest" time="73.714">
+    <failure message="[TC-JAP-15] FAIL - Loi validation: &quot;Salary is invalid. &apos;From&apos; must be less than or equal to &apos;To&apos;&quot;" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: [TC-JAP-15] FAIL - Loi validation: "Salary is invalid. 'From' must be less than or equal to 'To'"
+	at org.testng.Assert.fail(Assert.java:111)
+	at com.cvconnect.selenium.jobad.JobAdTest.testJobAdPosting(JobAdTest.java:173)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+    <system-out><![CDATA[
+========================================
+// TC-JAP-15: Validate invalid values -  salary from field with negative value
+// Muc tieu: Validate invalid values -  salary from field with negative value
+// Ky thuat: BVA
+// Du lieu dau vao:
+Salary
+method: Theo khoảng
+salary from: -1
+salary to: 2000000
+
+Other required fields are filled with valid values of that field
+// Ket qua mong doi: Display an error message to tell user to fill in with a positive number, job ad is not saved
+[TC-JAP-15] Keys trong data map: [level, description, salaryMethod, title, salaryFrom, hrPic, location, currency, position, department, jobType, deadline, salaryTo, numberOfRecruits]
+[Datepicker] Hien tai: May (5) 2026 | Muc tieu: thang 6 nam 2026
+[Datepicker] Hien tai: Jun (6) 2026 | Muc tieu: thang 6 nam 2026
+[JobAdPage] Da click trigger 'Luu va dang tin'
+[JobAdPage] Da chon visibility: Công khai
+// Ket qua thuc te: Loi validation: "Salary is invalid. 'From' must be less than or equal to 'To'"
+// Ket qua: FAIL
+]]></system-out>
+  </testcase>
+  <testcase name="testJobAdPosting[TestCase{id=&apos;TC-JAP-16&apos;, objective=&apos;Validate invalid values -  salary from field with decimal number&apos;, technique=&apos;ECP&apos;}](16)" classname="com.cvconnect.selenium.jobad.JobAdTest" time="58.179">
+    <system-out><![CDATA[
+========================================
+// TC-JAP-16: Validate invalid values -  salary from field with decimal number
+// Muc tieu: Validate invalid values -  salary from field with decimal number
+// Ky thuat: ECP
+// Du lieu dau vao:
+Salary
+method: Theo khoảng
+salary from: 1.5
+salary to: 2000000
+
+Other required fields are filled with valid values of that field
+// Ket qua mong doi: Display an error message to tell user not to fill in with a decimal number, job ad is not saved
+[TC-JAP-16] Keys trong data map: [level, description, salaryMethod, title, salaryFrom, hrPic, location, currency, position, department, jobType, deadline, salaryTo, numberOfRecruits]
+[Datepicker] Hien tai: May (5) 2026 | Muc tieu: thang 6 nam 2026
+[Datepicker] Hien tai: Jun (6) 2026 | Muc tieu: thang 6 nam 2026
+[JobAdPage] Da click trigger 'Luu va dang tin'
+[JobAdPage] Da chon visibility: Công khai
+// Ket qua thuc te: Tao tin thanh cong: Created successfully
+// Ket qua: PASS
+]]></system-out>
+  </testcase>
+  <testcase name="testJobAdPosting[TestCase{id=&apos;TC-JAP-17&apos;, objective=&apos;Validate invalid values - salary from field with special characters&apos;, technique=&apos;ECP&apos;}](17)" classname="com.cvconnect.selenium.jobad.JobAdTest" time="73.22">
+    <failure message="[TC-JAP-17] FAIL - Loi validation: &quot;Salary is invalid. &apos;From&apos; must be less than or equal to &apos;To&apos;&quot;" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: [TC-JAP-17] FAIL - Loi validation: "Salary is invalid. 'From' must be less than or equal to 'To'"
+	at org.testng.Assert.fail(Assert.java:111)
+	at com.cvconnect.selenium.jobad.JobAdTest.testJobAdPosting(JobAdTest.java:173)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+    <system-out><![CDATA[
+========================================
+// TC-JAP-17: Validate invalid values - salary from field with special characters
+// Muc tieu: Validate invalid values - salary from field with special characters
+// Ky thuat: ECP
+// Du lieu dau vao:
+Salary
+method: Theo khoảng
+salary from: -@><??:":{
+salary to: 2000000
+
+Other required fields are filled with valid values of that field
+// Ket qua mong doi: Display an error message to tell user to fill in with a positive number, job ad is not saved
+[TC-JAP-17] Keys trong data map: [level, description, salaryMethod, title, salaryFrom, hrPic, location, currency, position, department, jobType, deadline, salaryTo, numberOfRecruits]
+[Datepicker] Hien tai: May (5) 2026 | Muc tieu: thang 6 nam 2026
+[Datepicker] Hien tai: Jun (6) 2026 | Muc tieu: thang 6 nam 2026
+[JobAdPage] Da click trigger 'Luu va dang tin'
+[JobAdPage] Da chon visibility: Công khai
+// Ket qua thuc te: Loi validation: "Salary is invalid. 'From' must be less than or equal to 'To'"
+// Ket qua: FAIL
+]]></system-out>
+  </testcase>
+  <testcase name="testJobAdPosting[TestCase{id=&apos;TC-JAP-18&apos;, objective=&apos;Validate invalid values - salary from field with a very large number&apos;, technique=&apos;BVA&apos;}](18)" classname="com.cvconnect.selenium.jobad.JobAdTest" time="68.504">
+    <failure message="[TC-JAP-18] FAIL - Loi validation: Invalid data format" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: [TC-JAP-18] FAIL - Loi validation: Invalid data format
+	at org.testng.Assert.fail(Assert.java:111)
+	at com.cvconnect.selenium.jobad.JobAdTest.testJobAdPosting(JobAdTest.java:173)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+    <system-out><![CDATA[
+========================================
+// TC-JAP-18: Validate invalid values - salary from field with a very large number
+// Muc tieu: Validate invalid values - salary from field with a very large number
+// Ky thuat: BVA
+// Du lieu dau vao:
+Salary
+method: Theo khoảng
+salary from: 11111111111111112000000000000
+salary to: 2000000
+
+Other required fields are filled with valid values of that field
+// Ket qua mong doi: Display an error message to tell user to fill in with a valid number, job ad is not saved
+[TC-JAP-18] Keys trong data map: [level, description, salaryMethod, title, salaryFrom, hrPic, location, currency, position, department, jobType, deadline, salaryTo, numberOfRecruits]
+[Datepicker] Hien tai: May (5) 2026 | Muc tieu: thang 6 nam 2026
+[Datepicker] Hien tai: Jun (6) 2026 | Muc tieu: thang 6 nam 2026
+[JobAdPage] Da click trigger 'Luu va dang tin'
+[JobAdPage] Da chon visibility: Công khai
+// Ket qua thuc te: Loi validation: Invalid data format
+// Ket qua: FAIL
+]]></system-out>
+  </testcase>
+  <testcase name="testJobAdPosting[TestCase{id=&apos;TC-JAP-19&apos;, objective=&apos;Validate invalid values -  salary from field with space character between numbers&apos;, technique=&apos;ECP&apos;}](19)" classname="com.cvconnect.selenium.jobad.JobAdTest" time="51.837">
+    <failure message="[TC-JAP-19] FAIL - Tao tin thanh cong: Created successfully" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: [TC-JAP-19] FAIL - Tao tin thanh cong: Created successfully
+	at org.testng.Assert.fail(Assert.java:111)
+	at com.cvconnect.selenium.jobad.JobAdTest.testJobAdPosting(JobAdTest.java:173)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+    <system-out><![CDATA[
+========================================
+// TC-JAP-19: Validate invalid values -  salary from field with space character between numbers
+// Muc tieu: Validate invalid values -  salary from field with space character between numbers
+// Ky thuat: ECP
+// Du lieu dau vao:
+Organize (general)
+salary from: 1 2
+
+Other required fields are filled with valid values of that field
+// Ket qua mong doi: Display an error message to tell user to fill in with a valid number
+[TC-JAP-19] Keys trong data map: [level, description, salaryMethod, title, salaryFrom, hrPic, location, currency, position, department, jobType, deadline, salaryTo, numberOfRecruits]
+[Datepicker] Hien tai: May (5) 2026 | Muc tieu: thang 6 nam 2026
+[Datepicker] Hien tai: Jun (6) 2026 | Muc tieu: thang 6 nam 2026
+[JobAdPage] Da click trigger 'Luu va dang tin'
+[JobAdPage] Da chon visibility: Công khai
+// Ket qua thuc te: Tao tin thanh cong: Created successfully
+// Ket qua: FAIL
+]]></system-out>
+  </testcase>
+  <testcase name="testJobAdPosting[TestCase{id=&apos;TC-JAP-20&apos;, objective=&apos;Validate trim space character&apos;, technique=&apos;ECP&apos;}](20)" classname="com.cvconnect.selenium.jobad.JobAdTest" time="55.927">
+    <system-out><![CDATA[
+========================================
+// TC-JAP-20: Validate trim space character
+// Muc tieu: Validate trim space character
+// Ky thuat: ECP
+// Du lieu dau vao:
+Organize (general)
+salary from:   5000
+
+Other required fields are filled with valid values of that field
+// Ket qua mong doi: Display created job ad successful dialog, job ad is saved
+[TC-JAP-20] Keys trong data map: [level, description, salaryMethod, title, salaryFrom, hrPic, location, currency, position, department, jobType, deadline, salaryTo, numberOfRecruits]
+[Datepicker] Hien tai: May (5) 2026 | Muc tieu: thang 6 nam 2026
+[Datepicker] Hien tai: Jun (6) 2026 | Muc tieu: thang 6 nam 2026
+[JobAdPage] Da click trigger 'Luu va dang tin'
+[JobAdPage] Da chon visibility: Công khai
+// Ket qua thuc te: Tao tin thanh cong: Created successfully
+// Ket qua: PASS
+]]></system-out>
+  </testcase>
+</testsuite>
