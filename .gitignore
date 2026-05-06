@@ -1,0 +1,7 @@
+node_modules/
+newman/
+*.log
+.idea/
+.vscode/
+*.swp
+.DS_Store
